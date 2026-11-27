@@ -1,21 +1,10 @@
+
 <div align="center">
-
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <!-- Card principal -->
-      <img src="./profile-card.svg" width="100%">
-    </td>
-    <td align="center" width="50%">
-      <!-- Missão atual -->
-      <img src="./card.svg" width="100%">
-    </td>
-  </tr>
-</table>
-
-<br>
-
+  <img src="./Opção%20D%20%C2%B7%20Mapa@4x.png"
+       width="100%"
+       alt="Marco Andrade | Consumer Insights e Pesquisa de Mercado">
 </div>
+
 
 
 ## 👋 Sobre mim
